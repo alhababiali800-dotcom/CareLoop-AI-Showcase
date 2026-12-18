@@ -20,7 +20,27 @@ React · Web prototyping · AI integration
 
 ## Project gallery
 
-Screenshots and demonstrations will be added after review. No simulated screenshots are presented as actual application interfaces.
+Original project images previously shared on LinkedIn. All customer, transaction, and business records displayed in the application screenshots are demonstration data.
+
+### Dashboard
+
+![Dashboard](./dashboard.jpg)
+
+### Health learning journey
+
+![Health learning journey](./health-journey.jpg)
+
+### Interactive health quiz
+
+![Interactive health quiz](./interactive-quiz.jpg)
+
+### Medication reminder demo
+
+![Medication reminder demo](./medication-reminders.jpg)
+
+### FIKRA participation certificate
+
+![FIKRA participation certificate](./fikra-participation-certificate.jpg)
 
 ## About this repository
 
